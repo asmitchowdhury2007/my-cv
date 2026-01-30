@@ -1,0 +1,20 @@
+.my-table{
+    border-collapse: collapse;
+    width: 50%;
+    
+}
+.my-table th , .my-table td {
+    border-bottom: 1px solid black;
+    border-top: 0.5px solid black;
+    border-right: 0.5px solid black;
+    border-left: 0 px solid black;
+
+
+    padding: 4px;
+    text-align: center;
+
+}
+.my-table tr: last-child td{
+    border-bottom : 8px solid blue;
+
+}
